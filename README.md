@@ -3,7 +3,7 @@
 A lightweight REST API built with **Express.js** to serve Japanese prefecture, city, and town data from static JSON files.  
 Ideal for address forms, dropdowns, and autocomplete systems.
 
-## 📁 Project Structure
+## Project Structure
 prefecture-api/<br>
 ├─ data/<br>
 │ ├─ fukuoka.json<br>
