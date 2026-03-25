@@ -1,0 +1,16 @@
+{
+  "name": "japanese-prefecture-city-town-api",
+  "version": "1.0.0",
+  "description": "APIs for fetching Japanese cities and towns along with zip codes based on prefecture",
+  "main": "server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ayubur Rahaman",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
